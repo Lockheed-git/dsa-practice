@@ -1,5 +1,9 @@
 # 数算 A · 练习室
 
+[期末练习室](https://lockheed-git.github.io/dsa-practice/final/) · 第 7–12 章 160 题，模拟卷 17 题。离线打开 `dist/final/index.html`，进度与期中版分开保存。期末版可运行 `python scripts/final/build.py` 从内置 PDF 重建，再用 `node scripts/final/test.cjs` 测试（需 Playwright 和 Edge）。
+
+## 期中练习室
+
 从 `期中复习题库(1).pdf` 提取的静态练习网站。共 **210 道**：184 道分章题、26 道模拟题。
 
 公开练习网址：**https://lockheed-git.github.io/dsa-practice/**
